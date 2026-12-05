@@ -2,19 +2,19 @@ Origin: Axel APT (Ubuntu)
 Label: Axel APT (Ubuntu)
 Suite: stable
 Codename: ubuntu2404
-Date: Fri, 04 Sep 2026 20:54:40 UTC
+Date: Sat, 05 Dec 2026 12:53:57 UTC
 Architectures: amd64
 Components: main
 Description: Axel's apps for Ubuntu-based Mint
 MD5Sum:
- f10017433ce2dba025e0b82809d70ace 1004 main/binary-amd64/Packages
- d162849b1889272fa7d1a4488bb993e5 640 main/binary-amd64/Packages.gz
+ c676c770aa220bb8d9a53d67f5c94243 1004 main/binary-amd64/Packages
+ caece3a1cdd7537f714496ae02b846c9 639 main/binary-amd64/Packages.gz
  ed414aae5c54ad086f873bb0df6dcba1 150 main/binary-amd64/Release
 SHA1:
- 823164c8e91e1fd5e737204ff1e0360b76fc2a4b 1004 main/binary-amd64/Packages
- 36b5158b99cea24e688bbd07e0e9d01eb56ce82f 640 main/binary-amd64/Packages.gz
+ 599414ddda6043d5015ca8dbe0432582be5089a6 1004 main/binary-amd64/Packages
+ 281a66c5ad71c9e3ee5e53d400f73fca810a677d 639 main/binary-amd64/Packages.gz
  bd4cc77f1a027f086a38fc546a38a718f2588395 150 main/binary-amd64/Release
 SHA256:
- 935816019c45d17ed4a4a6b3399b10191806f5f8a4b5c5225770a9933c3f9449 1004 main/binary-amd64/Packages
- 30581d32d3371161261d91c1ff0118390f049bd1fcff021a7c65ed04fb263556 640 main/binary-amd64/Packages.gz
+ c1d3d5a3a723a4b90dc464426995e9c0c46915a01d12f8978e28c173f325dcc6 1004 main/binary-amd64/Packages
+ 65db39e8f34c96dc6cf46f9b28775be1770ce1be558314ea627b9ea30b0979d5 639 main/binary-amd64/Packages.gz
  9ee1c21f61015c5a5eb70f97222850faea472143eaa86be769e5fbd0a8ce6ec8 150 main/binary-amd64/Release
