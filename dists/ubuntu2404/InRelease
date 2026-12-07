@@ -5,26 +5,26 @@ Origin: Axel APT (Ubuntu)
 Label: Axel APT (Ubuntu)
 Suite: stable
 Codename: ubuntu2404
-Date: Mon, 07 Dec 2026 04:17:55 UTC
+Date: Mon, 07 Dec 2026 04:55:18 UTC
 Architectures: amd64
 Components: main
 Description: Axel's apps for Ubuntu-based Mint
 MD5Sum:
- 5be28424cec7915f966b58638c0f1284 1004 main/binary-amd64/Packages
- fa2150cb05e1ee08848d02c379b3dd0d 642 main/binary-amd64/Packages.gz
+ a2c588c5fb85369af228f5ea24022ded 1004 main/binary-amd64/Packages
+ c4690dbfadfa7db93c84807c2550fc1a 643 main/binary-amd64/Packages.gz
  ed414aae5c54ad086f873bb0df6dcba1 150 main/binary-amd64/Release
 SHA1:
- d3148689b18a8101193e4bb10a18c3806116ddfc 1004 main/binary-amd64/Packages
- 5a12d9a55850218d358fd5caecb7c642eb4c7f2d 642 main/binary-amd64/Packages.gz
+ 88573871e39074a5ca2e6e03383d2c3101fbb653 1004 main/binary-amd64/Packages
+ 4c89c3c86a267cd272d95090e51df72323f9b5c6 643 main/binary-amd64/Packages.gz
  bd4cc77f1a027f086a38fc546a38a718f2588395 150 main/binary-amd64/Release
 SHA256:
- 6f854575055b1cc589abaafe1b76be2bf2dd1d6e9521ec0ba5893ddf9bcb7454 1004 main/binary-amd64/Packages
- 0032346e2d4020d1f600807cb85901397d0047ad7665bc6f32d5fd0a0acc34fe 642 main/binary-amd64/Packages.gz
+ fa0ece3b936c810ae7eaa874e5988943b5d60b4f43f56167fb2f15a86f1e63d4 1004 main/binary-amd64/Packages
+ 1b5c97a4cc33a828297595d89d40ecf75e5fbacf5842ea25827403fc3f8c25f5 643 main/binary-amd64/Packages.gz
  9ee1c21f61015c5a5eb70f97222850faea472143eaa86be769e5fbd0a8ce6ec8 150 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxYzcwAKCRDwKh+neD2j
-0uNaAPoCvM2vaOrZD7/odmDcAe8MyCOCpDpbgQ6IZb2tZsUBRAD+K1XEipxu2rFE
-ogRxpzPUF/bcNRgZM5SJtykNTwSMeQM=
-=eAec
+iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxY8NgAKCRDwKh+neD2j
+0mIoAP46dd1aN6UnTXrP8C6eNcb05fw04VVdh3mUuGk5nLfASQEA1c8MetpeJEnm
+3BPQEOzwVmQgCZePV0zDAcaHlBpygwY=
+=bO0A
 -----END PGP SIGNATURE-----
