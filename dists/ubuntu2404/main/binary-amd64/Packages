@@ -1,17 +1,17 @@
 Package: mint-dynamic-theme
-Version: 4.1.3-1+ubuntu2404
+Version: 4.2.0-1+ubuntu2404
 Architecture: all
 Maintainer: Axel Luna <me@axel-luna.com.ar>
-Installed-Size: 26784
+Installed-Size: 26791
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-xapp-1.0, libglib2.0-bin, libnotify-bin
 Homepage: https://github.com/AxelExequielLuna/mint-dynamic-theme
 Priority: optional
 Section: x11
-Filename: pool/main/m/mint-dynamic-theme/mint-dynamic-theme_4.1.3-1+ubuntu2404_all.deb
-Size: 6679614
-SHA256: 3c7300ee70669985cff4d9e5219c8923f6fa3a5baa348621b327f00f366fd2b5
-SHA1: 2080aef8dc547c1bad925727ebcc5da16bf48bfc
-MD5sum: 9dd454f335932dc94f979ba4788248ac
+Filename: pool/main/m/mint-dynamic-theme/mint-dynamic-theme_4.2.0-1+ubuntu2404_all.deb
+Size: 6683080
+SHA256: c5d3660a17ea5a3273284ee03ab3b03b1ea9c03c5f7bdcc9b31e9d79fd4f125d
+SHA1: 50ce5b83caf4a486de665ecef2039981da43e2df
+MD5sum: 97070367860ed9858d4a451e0e527468
 Description: Dynamic theme switcher for Linux Mint (Cinnamon, MATE, XFCE)
  Automatically changes the GTK, icon and desktop theme based on
  the dominant color of the current wallpaper.
